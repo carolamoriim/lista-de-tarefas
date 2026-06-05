@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Tarefas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Minhas Tarefas</h1>
+
+        <div class="adicionar">
+            <input type="text" id="input-tarefa" placeholder="Digite uma tarefa...">
+            <button id="btn-adicionar">Adicionar</button>
+        </div>
+
+        <div class=" filtros">
+            <button class="filtro" data-filtro="todas">Todas</button>
+            <button class="filtro" data-filtro="pendentes">Pendentes</button>
+            <button class="filtro" data-filtro="concluidas">Concluídas</button>
+        </div>
+
+        <ul id="lista-tarefas"></ul>
+
+        <p id="contador"></p>
+
+    </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #e8f0f2;
+  font-family: "Inter", sans-serif;
+  height: 100vh;
+  display: flex;
+}
+
+.container {
+  width: 500px;
+  margin: auto;
+  background-color: #f4f8f9;
+  padding: 2rem;
+  gap: 20px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.37);
+  border-radius: 0.75rem;
+}
+
+h1 {
+  font-size: 22px;
+  font-weight: 500;
+  color: #2e4a56;
+}
+
+#input-tarefa {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #a8c8d8;
+  border-radius: 12px;
+  font-size: 1rem;
+}
+
+#btn-adicionar {
+  background-color: #f4a7c0;
+  font-size: 1rem;
+  color: #f4f8f9;
+  padding: 8px 15px;
+  border: 2px solid #f4a7c0;
+  border-radius: 12px;
+  cursor: pointer;
+  opacity: 1;
+  transition: 0.5s;
+}
+
+#btn-adicionar:hover {
+  opacity: 0.5;
+}
+
+.adicionar {
+  display: flex;
+  gap: 1rem;
+}
+
+.filtros {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.filtros > button:hover {
+  opacity: 0.5;
+}
+
+.filtro {
+  width: 100%;
+  border-radius: 120px;
+  padding: 8px;
+  border: 2px solid #a8c8d8;
+  cursor: pointer;
+}
+
+ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+li {
+  display: flex;
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  list-style: none;
+  align-items: center;
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: #2e4a56;
+  justify-content: space-between;
+}
+
+.btn-complete {
+  opacity: 0.5;
+}
+
+.btn-list {
+  font-size: 14px;
+  padding: 5px 10px;
+  width: 100px;
+  height: 30px;
+  border: 2px solid;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.btn-selectd {
+  background-color: #a8c8d8;
+}
+
+li > div {
+  display: flex;
+  gap: 10px;
+}
+
+.remove {
+  border-color: #f4a7c0;
+  color: #d83f70;
+}
+
+.concluir {
+  border-color: #a8c8d8;
+  color: #3f5966;
+}
+
+p {
+  color: #8aaab8;
+}
